@@ -1,4 +1,0 @@
-# Json API
-
-* Create Game
-
