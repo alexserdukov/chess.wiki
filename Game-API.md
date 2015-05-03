@@ -35,12 +35,12 @@ Request
 Response
 Http OK, any error
 
-*Delete Game
+* Delete Game
 
 Http DELETE
 Url /games/<id>
 
-*Get game
+* Get game
 
 Request
 HTTP GET
