@@ -1,5 +1,5 @@
 # User API
-<mytext>hello</mytext>
+<bq>hello</bq>
 * URL: "/api/users/{id}"
 * HTTP Method: GET.
 * Response example:   
