@@ -1,8 +1,8 @@
 # User API
 
 * URL: "/api/users/{id}"
-HTTP Method: GET.
-Response: 
+* HTTP Method: GET.
+* Response: 
 {
     "id": "1",
     "email": "test@test.com",
