@@ -1,6 +1,6 @@
 # User API
 
-*Get user by ID*
+* *Get user by ID*
 * URL: "/api/users/{id}"
 * HTTP Method: GET.
 * Response example:   
@@ -17,10 +17,6 @@
         "isAdmin": true
      }
 }</pre>
-
-# User API
-
-
 
 * URL: "/api/users/{id}"
 * HTTP Method: DELETE.
