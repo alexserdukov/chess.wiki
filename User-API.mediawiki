@@ -1,7 +1,7 @@
 # User API
 
 * URL: "/api/users/{id}"
-HTTP Method: GET
+HTTP Method: GET.
 Response: 
 {
     "id": "1",
