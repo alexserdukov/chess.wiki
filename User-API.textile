@@ -1,9 +1,9 @@
 # User API
-<bq>hello</bq>
+<??>hello</??>
 * URL: "/api/users/{id}"
 * HTTP Method: GET.
 * Response example:   
-<bc>{
+<pre>{
     "id": "1",
     "email": "test@test.com",
     "password": "12345",
@@ -15,7 +15,7 @@
         "name": "admin",
         "isAdmin": true
      }
-}</bc>
+}</pre>
 
 # User API
 
