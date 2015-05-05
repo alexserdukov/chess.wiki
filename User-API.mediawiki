@@ -2,7 +2,7 @@
 
 * URL: "/api/users/{id}"
 * HTTP Method: GET.
-* Response: 
+* Response 
 {   
     "id": "1",
     "email": "test@test.com",
