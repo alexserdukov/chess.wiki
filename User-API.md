@@ -1,6 +1,6 @@
 # User API
 
-* *Get user by ID*
+## Get user by ID
 * URL: "/api/users/{id}"
 * HTTP Method: GET.
 * Response example:   
@@ -18,9 +18,16 @@
      }
 }</pre>
 
+## Delete user by ID
 * URL: "/api/users/{id}"
 * HTTP Method: DELETE.
 * Response example:   
+  Response Http OK (if OK), Http 404 Not Found (if user wasn't found)
+
+## Update user by ID
+* URL: "/api/users/{id}"
+* HTTP Method: PUT.
+* Request body example:
 <pre>{
     "id": "1",
     "email": "test@test.com",
@@ -34,3 +41,5 @@
         "isAdmin": true
      }
 }</pre>
+* Response example:   
+  Response Http OK (if OK), Http 404 Not Found (if user wasn't found)
