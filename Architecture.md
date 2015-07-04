@@ -1,6 +1,7 @@
 Communication protocol between client and server is <b>REST<b>.
 
 The project consists of two parts:
+
 1. Chess server:
  * chess-api - REST API exposed
  * chess-model - REST + Service model
