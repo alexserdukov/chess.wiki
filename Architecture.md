@@ -6,5 +6,5 @@ The project consists of two parts:
  * chess-model - REST + Service model
  * chess-db - Chess DB layer
  * chess-service - Business logic layer
-2. Chess client
+2. Chess client :
  * chess-web - JS/HTML/CSS application
