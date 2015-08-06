@@ -6,7 +6,7 @@
 * HTTP header required: Basic Auth
 *  Response:
   - HTTP STATUS 201 "CREATED" (if OK)
-  - HTTP STATUS 400 "BAD_REQUEST" (if user already exists)
+  - HTTP STATUS 400 "BAD_REQUEST" (error; if user already exists)
 
 ## Login
 * URL: "/api/users/login"
@@ -14,8 +14,8 @@
 * HTTP header required: Basic Auth
 * Response:
   - HTTP STATUS 200 "OK" (if OK)
-  - HTTP STATUS 400 "BAD_REQUEST" (if user already exists)
-*  Response example (if HTTP STATUS = 200):
+  - HTTP STATUS 400 "BAD_REQUEST" (error; if user doesn't exists)
+*  Response body example (if HTTP STATUS = 200):
 <pre>{
     "id": "1",
     "email": "test@test.com",
@@ -30,10 +30,19 @@
      }
 }</pre>
 
+## Logout
+* URL: "/api/users/logout"
+* HTTP Method: POST
+* HTTP header required: "id" (user id)
+*  Response:
+  - HTTP STATUS 204 "NO_CONTENT"
+
 ## Get user by ID
 * URL: "/api/users/{id}"
-* HTTP Method: GET.
-* Response example:   
+* HTTP Method: GET
+* Response:
+  - HTTP STATUS 200 "OK"
+* Response body example:   
 <pre>{
     "id": "1",
     "email": "test@test.com",
@@ -50,13 +59,14 @@
 
 ## Delete user by ID
 * URL: "/api/users/{id}"
-* HTTP Method: DELETE.
-* Response example:   
-  Response Http OK (if OK), Http 404 Not Found (if user wasn't found)
+* HTTP Method: DELETE
+* Response:   
+  - HTTP STATUS 200 "OK" (if OK)
+  - HTTP STATUS 404 "NOT_FOUND" (if user wasn't found)
 
 ## Update user by ID
 * URL: "/api/users/{id}"
-* HTTP Method: PUT.
+* HTTP Method: PUT
 * Request body example:
 <pre>{
     "id": "1",
@@ -71,5 +81,6 @@
         "isAdmin": true
      }
 }</pre>
-* Response example:   
-  Response Http OK (if OK), Http 404 Not Found (if user wasn't found)
+* Response:   
+  - HTTP STATUS 200 "OK" (if OK)
+  - HTTP STATUS 404 "NOT_FOUND" (if user wasn't found)
