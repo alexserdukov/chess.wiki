@@ -1,8 +1,9 @@
 # User API
 
-## Get user by ID
-* URL: "/api/users/{id}"
-* HTTP Method: GET.
+## Register
+* URL: "/api/register"
+* HTTP Method: POST.
+* HTTP header required: Basic Auth
 * Response example:   
 <pre>{
     "id": "1",
@@ -17,6 +18,13 @@
         "isAdmin": true
      }
 }</pre>
+
+## Get user by ID
+* URL: "/api/users/{id}"
+* HTTP Method: GET.
+*  Response:
+  - HTTP STATUS 201 "CREATED" (if OK)
+  - HTTP STATUS 400 "BAD_REQUEST" (if user already exists)
 
 ## Delete user by ID
 * URL: "/api/users/{id}"
